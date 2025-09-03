@@ -9,6 +9,7 @@ export default function About() {
                 <Text>Про мене</Text>
                 <Text>тут має бути номер Телефону</Text>
                 <Text>тут має бути Адреса</Text>
+                <Link href="/education" style={styles.link}>Освіта</Link>
             </View>
         </View>
     );
@@ -26,8 +27,7 @@ const styles = StyleSheet.create({
         alignItems: "center",
     },
     link: {
-        top: -15,
-        color: "#1a1616ff",
+        color: "#5035c7ff",
         fontSize: 16,
         fontWeight: "bold",
     },

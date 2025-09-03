@@ -1,19 +1,22 @@
 import { Text, View, StyleSheet, Image } from "react-native";
+import ThemedView from "../components/ThemedView";
+import ThemedText from "../components/ThemedText";
 
 
 export default function Hobby() {
     return (
-        <View style={styles.container}>
+         <ThemedView style={styles.container}>
+        {/* <View style={styles.container}> */}
             <View style={styles.myInfo}>
-                <Text>Назва хоббі</Text>
-                <Text>Опис</Text>
+                <ThemedText>Назва хоббі</ThemedText>
+                <ThemedText>Опис</ThemedText>
                 <Image
                     source={require('../assets/img1.jpg')}
                     style={styles.image}
                     resizeMode="cover"
                 />
             </View>
-        </View>
+        </ThemedView>
     );
 };
 
@@ -23,7 +26,6 @@ const styles = StyleSheet.create({
         justifyContent: "center",
         alignItems: "center",
         padding: 20,
-        backgroundColor: "#f5f5f5",
     },
     myInfo: {
         justifyContent: "center",

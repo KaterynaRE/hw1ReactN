@@ -1,13 +1,15 @@
 import { Text, View, StyleSheet } from "react-native";
+import ThemedView from "../components/ThemedView";
+import ThemedText from "../components/ThemedText";
 
 
 export default function Education() {
     return (
-        <View style={styles.container}>
+         <ThemedView style={styles.container}>
             <View style={styles.myInfo}>
-                <Text>Про освіту</Text>
+                <ThemedText>Про освіту</ThemedText>
             </View>
-        </View>
+        </ThemedView>
     );
 };
 
